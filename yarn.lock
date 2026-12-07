@@ -1348,9 +1348,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@neonscience/portal-core-components@npm:3.1.0-dev.19a7507":
-  version: 3.1.0-dev.19a7507
-  resolution: "@neonscience/portal-core-components@npm:3.1.0-dev.19a7507"
+"@neonscience/portal-core-components@npm:3.1.0-dev.96a3d85":
+  version: 3.1.0-dev.96a3d85
+  resolution: "@neonscience/portal-core-components@npm:3.1.0-dev.96a3d85"
   dependencies:
     "@bokeh/bokehjs": "npm:3.9.2"
     "@emotion/cache": "npm:^11.14.0"
@@ -1415,7 +1415,7 @@ __metadata:
       optional: true
   bin:
     neonscience-portal-core-components--sync-assets: bin/sync-assets.js
-  checksum: 10c0/406bd1c2743154dfb4ca26a586c8e03d1a8ae266d3dc1acc25650dc69c1e945b6ee0d6bfd41af106c200e8407db58c683aaee17ece3c89562d947deb0237c0ef
+  checksum: 10c0/48926fe7a4580963d08582e68d0a896c8edbe584a2210a5f75bcff5056b5ec1b85ceaf0372df7a1237dfad156a26d9e2b8599b542c9b0eb00fa34e6b22afc718
   languageName: node
   linkType: hard
 
@@ -3323,7 +3323,7 @@ __metadata:
     "@emotion/styled": "npm:^11.14.1"
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@reduxjs/toolkit": "npm:^2.14.0"
     "@types/lodash": "npm:^4.17.27"
     "@types/node": "npm:^26.6.6"
@@ -4264,7 +4264,7 @@ __metadata:
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
     "@mui/x-date-pickers": "npm:^9.18.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@types/lodash": "npm:^4.17.27"
     "@types/node": "npm:^26.6.6"
     "@types/react": "npm:^19.3.0"
@@ -6722,7 +6722,7 @@ __metadata:
     "@material-table/core": "npm:^8.0.3"
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@types/lodash": "npm:^4.17.27"
     "@types/node": "npm:^26.6.6"
     "@types/react": "npm:^19.3.0"
@@ -6859,7 +6859,7 @@ __metadata:
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
     "@mui/x-date-pickers": "npm:^9.18.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@types/lodash": "npm:^4.17.27"
     "@types/node": "npm:^26.6.6"
     "@types/react": "npm:^19.3.0"
@@ -7486,7 +7486,7 @@ __metadata:
     "@emotion/styled": "npm:^11.14.1"
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@reduxjs/toolkit": "npm:^2.14.0"
     "@types/d3": "npm:^7.4.3"
     "@types/lodash": "npm:^4.17.27"
@@ -8035,7 +8035,7 @@ __metadata:
     "@emotion/styled": "npm:^11.14.1"
     "@mui/icons-material": "npm:^9.5.0"
     "@mui/material": "npm:^9.5.0"
-    "@neonscience/portal-core-components": "npm:3.1.0-dev.19a7507"
+    "@neonscience/portal-core-components": "npm:3.1.0-dev.96a3d85"
     "@reduxjs/toolkit": "npm:^2.14.0"
     "@types/lodash": "npm:^4.17.27"
     "@types/node": "npm:^26.6.6"
